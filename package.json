@@ -1,0 +1,14 @@
+{
+  "name": "codex-wiki",
+  "private": false,
+  "type": "module",
+  "bin": {
+    "codex-wiki-install": "./bin/codex-wiki-install.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  }
+}
